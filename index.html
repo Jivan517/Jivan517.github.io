@@ -1,141 +1,518 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-   <meta name="google-site-verification" content="Img9IdrmjbYfCe0Eq9RhfEGMY1PS5kys9wQ9rmKpbWg" />
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="keywords" content="Jivan Nepali's Personal Blog, Personal Website, Programming Blog, Jeevan Nepali, Jiwan, Jeevan, Jivan">
-    <meta name="author" content="Jivan Nepali">
-    <link rel="shortcut icon" href="/favicon.ico">
+<html lang="en" data-theme="dark">
+<head>
+  <meta name="google-site-verification" content="Img9IdrmjbYfCe0Eq9RhfEGMY1PS5kys9wQ9rmKpbWg">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jivan Nepali — Software Engineer</title>
+  <meta name="description" content="Software engineer based in the Washington DC–Baltimore Area specializing in C#/.NET, API design, performance optimization, and AI agents development.">
+  <meta name="keywords" content="Jivan Nepali, Software Engineer, C#, .NET, ASP.NET Core, API Design, Performance Optimization, AI Agents, Agentic Workflows, LLM, RAG">
+  <meta name="author" content="Jivan Nepali">
+  <meta property="og:title" content="Jivan Nepali — Software Engineer">
+  <meta property="og:description" content="Full-stack software engineer, iOS builder, and AI/ML enthusiast in the Washington DC–Baltimore Area.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jivannepali.me/">
+  <link rel="canonical" href="https://jivannepali.me/">
+  <link rel="shortcut icon" href="/favicon.ico">
 
-    <title>Jivan Nepali - Personal Blog</title>
+  <!-- Clean developer typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Bootstrap core CSS -->
-    <link href="assets/css/bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
 
-    <!-- Custom styles for this template -->
-    <link href="assets/css/style.css" rel="stylesheet">
-    <link href="assets/css/font-awesome.min.css" rel="stylesheet">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1404463713209194" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="bg-backdrop" aria-hidden="true"></div>
 
-    <!-- Just for debugging purposes. Don't actually copy this line! -->
-    <!--[if lt IE 9]><script src="../../assets/js/ie8-responsive-file-warning.js"></script><![endif]-->
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">JN</span>
+        <span>Jivan Nepali</span>
+      </a>
 
-    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
-	  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1404463713209194"
-     crossorigin="anonymous"></script>
-	</head>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+        <a href="about.html">Bio</a>
+      </nav>
 
-  <body>
-
-    <!-- Static navbar -->
-    <div class="navbar navbar-default navbar-fixed-top" role="navigation">
-      <div class="container">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-
-        </div>
-        <div class="navbar-collapse collapse">
-          <ul class="nav navbar-nav navbar-right">
-            <li class="active"><a href="index.html">Home</a></li>
-           <!-- <li><a href="about.html">About</a></li>-->
-<li><a href ="https://blog.jivannepali.me" target ="_blank" alt="Personal Blog">Personal Blog</a></li>
-			<li><a href="https://code.jivannepali.me" target ="_blank" alt="Programming Blog">Programming Blog</a></li>
-		<li><a href="http://www.slideshare.net/nepaliJivanD" target ="_blank" alt="Presentations">Presentations</a></li>
-          </ul>
-        </div><!--/.nav-collapse -->
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="icon-moon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
       </div>
     </div>
+  </header>
 
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Software Engineer · Washington DC–Baltimore Area</span>
+          </div>
 
-	<div id="headerwrap">
-	    <div class="container">
-			<div class="row">
-				<div class="col-lg-8 col-lg-offset-2">
-				<!-- I commented this one	<h4>hi, there - it's me</h4> -->
-					<a href="http://www.babynamespedia.com/meaning/Jivan" target = "_blank" alt="Meaning of My Name :)"><h1>JIVAN NEPALI</h1></a> <!--(Pronounces name: JI-vahn nuh-PAH-lee)-->
-					<h4 style="color:fuchsia;font-weight:bold;"> #software engineer, AI/ML enthusiast, traveler</h4>
-					
-					<!-- You know me, right? I dunno how I became traveler, LOL -->
-				</div>
-			</div><! --/row -->
-	    </div> <!-- /container -->
-	</div><! --/headerwrap -->
-	
-	<center>
-	<div id="footerwrap">
-		<div class="container">
-			<div class="row centered">
-				
-			
-				<div class="col-lg-12">
-					<p>Washington DC-Baltimore Area&nbsp;||&nbsp;<a href="mailto:contact@jivannepali.me">contact@jivannepali.me</a></p>
-				</div>
-				<div class="col-lg-12">
-				
-					<p>Copyright &copy; <script>document.write(new Date().getFullYear())</script> || Jivan Nepali </p>
-				</div>
-			</div>
-		</div>
-	</div><! --/footerwrap -->
-	
-	</center>
-	
-	<center>
-	<div id="social">
-		<div class="container">
-			<div class="row centered">
-				<div class="col-lg-3">
-					<a href="https://github.com/Jivan517"><i class="fa fa-dribbble"></i></a>
-				</div>
-				<div class="col-lg-3">
-					<a href="http://www.facebook.com/nepalijivanD" target ="_blank"><i class="fa fa-facebook"></i></a>
-				</div>
-				<div class="col-lg-3">
-					<a href="http://www.twitter.com/jivan517" target ="_blank"><i class="fa fa-twitter"></i></a>
-				</div>
-				<div class="col-lg-3">
-					<a href="http://www.linkedin.com/in/jivannepali" target ="_blank"><i class="fa fa-linkedin"></i></a>
-				</div>
-				
-				
-			</div><! --/row -->
-		</div><! --/container -->
-	</div><! --/social -->
+          <h1>
+            Engineering fast systems,
+            <span class="gradient-text">APIs, &amp; AI agents.</span>
+          </h1>
 
-</center>
+          <p class="hero-lead">
+            I'm <strong>Jivan Nepali</strong> — a software engineer specializing in <strong>C# / .NET</strong>, scalable <strong>API design</strong>, <strong>performance optimization</strong>, and <strong>AI agent development</strong>.
+          </p>
 
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projects">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              View Projects
+            </a>
+            <a class="btn btn-secondary" href="#contact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              Get in Touch
+            </a>
+          </div>
 
-    <!-- Bootstrap core JavaScript
-    ================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-	  <!-- Default Statcounter code for Home Page
-https://jivannepali.me/ -->
-<script type="text/javascript">
-var sc_project=12999798; 
-var sc_invisible=1; 
-var sc_security="21083e72"; 
-</script>
-<script type="text/javascript"
-src="https://www.statcounter.com/counter/counter.js"
-async></script>
-<noscript><div class="statcounter"><a title="Web Analytics"
-href="https://statcounter.com/" target="_blank"><img
-class="statcounter"
-src="https://c.statcounter.com/12999798/0/21083e72/1/"
-alt="Web Analytics"
-referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
-<!-- End of Statcounter Code -->
-  </body>
+          <div class="hero-socials">
+            <a class="social-pill" href="https://github.com/Jivan517" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+              </svg>
+              GitHub
+            </a>
+            <a class="social-pill" href="https://www.linkedin.com/in/jivannepali" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              LinkedIn
+            </a>
+            <a class="social-pill" href="https://code.jivannepali.me" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+              Tech Blog
+            </a>
+            <a class="social-pill" href="https://twitter.com/jivan517" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+              </svg>
+              @jivan517
+            </a>
+          </div>
+        </div>
+
+        <!-- Developer profile card -->
+        <aside class="code-window" aria-label="Developer profile summary">
+          <div class="code-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="d-red"></span>
+              <span class="d-yellow"></span>
+              <span class="d-green"></span>
+            </div>
+            <span class="code-title">developer.config.ts</span>
+            <span class="code-title">UTF-8</span>
+          </div>
+          <pre class="code-body"><code><span class="tok-k">export const</span> <span class="tok-v">developer</span> <span class="tok-p">= {</span>
+  <span class="tok-v">name</span><span class="tok-p">:</span> <span class="tok-s">"Jivan Nepali"</span><span class="tok-p">,</span>
+  <span class="tok-v">role</span><span class="tok-p">:</span> <span class="tok-s">"Software Engineer"</span><span class="tok-p">,</span>
+  <span class="tok-v">location</span><span class="tok-p">:</span> <span class="tok-s">"Washington DC–Baltimore Area"</span><span class="tok-p">,</span>
+  <span class="tok-v">roots</span><span class="tok-p">:</span> <span class="tok-s">"Dang, Nepal"</span><span class="tok-p">,</span>
+  <span class="tok-v">education</span><span class="tok-p">:</span> <span class="tok-s">"BE Computer Engineering, IOE Pulchowk"</span><span class="tok-p">,</span>
+  <span class="tok-v">coreStack</span><span class="tok-p">: [</span><span class="tok-s">"C# / .NET"</span><span class="tok-p">,</span> <span class="tok-s">"API Design"</span><span class="tok-p">,</span> <span class="tok-s">"Performance"</span><span class="tok-p">,</span> <span class="tok-s">"AI Agents"</span><span class="tok-p">],</span>
+  <span class="tok-v">focus</span><span class="tok-p">: [</span><span class="tok-s">"Low Latency"</span><span class="tok-p">,</span> <span class="tok-s">"Agentic Workflows"</span><span class="tok-p">,</span> <span class="tok-s">"Clean Architecture"</span><span class="tok-p">],</span>
+  <span class="tok-v">email</span><span class="tok-p">:</span> <span class="tok-s">"contact@jivannepali.me"</span>
+<span class="tok-p">};</span></code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">01 / About</span>
+            <h2>Engineer, builder &amp; lifelong learner</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-copy">
+            <p>
+              Originally from <strong>Dang, Nepal</strong>, I completed my Bachelor's in Computer Engineering at the <strong>Institute of Engineering, Pulchowk Campus</strong>, where I worked on a warehouse-based intelligent banking transaction analysis system.
+            </p>
+            <p>
+              Today I live and build software in the <strong>Washington DC–Baltimore Area</strong> — focusing on <strong>C# / .NET</strong> systems, resilient <strong>API design</strong>, <strong>performance optimization</strong>, and practical <strong>AI agent workflows</strong>.
+            </p>
+            <div class="focus-grid">
+              <div class="focus-item">
+                <strong>C# / .NET &amp; API Design</strong>
+                <span>ASP.NET Core, RESTful contracts, Clean Architecture, microservices &amp; secure integrations.</span>
+              </div>
+              <div class="focus-item">
+                <strong>Performance Optimization</strong>
+                <span>Profiling, async concurrency, caching strategies, SQL tuning &amp; low-latency systems.</span>
+              </div>
+              <div class="focus-item">
+                <strong>AI Agents Development</strong>
+                <span>Agentic workflows, tool &amp; function calling, RAG pipelines, LLM orchestration &amp; evaluation.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card travel-card">
+            <img src="assets/img/travel-thumb.jpg" alt="Jivan Nepali traveling on a giant swing above lush green trees" loading="lazy">
+            <div class="travel-caption">
+              <strong>Beyond the terminal</strong>
+              <span>When I'm not shipping code, you'll find me traveling, watching cricket, playing football, or exploring data &amp; side projects.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">02 / Selected Work</span>
+            <h2>Projects &amp; Repositories</h2>
+            <p class="section-subtitle">Public open-source, architecture, and machine learning projects hosted on GitHub.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="web">Web &amp; Full-Stack</button>
+            <button class="filter-btn" type="button" data-filter="java">Java &amp; Architecture</button>
+            <button class="filter-btn" type="button" data-filter="data">Data &amp; ML</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card" data-category="web java">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <span class="visibility-tag public">Public</span>
+            </div>
+            <h3>Online Shopping Store</h3>
+            <p>End-to-end e-commerce web application built to apply Spring MVC, Spring Security, Hibernate ORM, JTA transactions, and Spring Web Services.</p>
+            <div class="tech-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Spring MVC</span>
+              <span class="tag">Hibernate</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Jivan517/Online-Shopping-Store" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="java">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <span class="visibility-tag public">Public</span>
+            </div>
+            <h3>Check-In / Check-Out Framework</h3>
+            <p>Reusable Java framework for car rentals, book rentals, library management, and asset tracking systems designed with classic Gang of Four patterns.</p>
+            <div class="tech-tags">
+              <span class="tag">Java</span>
+              <span class="tag">GoF Patterns</span>
+              <span class="tag">Architecture</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Jivan517/Check-In-Check-out-Framework" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="java data">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 20V10M12 20V4M6 20v-6"></path>
+                </svg>
+              </div>
+              <span class="visibility-tag public">Public</span>
+            </div>
+            <h3>BigData &amp; Algorithms</h3>
+            <p>Solutions for Hadoop, MapReduce, and Spark workloads alongside foundational algorithm implementations and design-pattern exercises.</p>
+            <div class="tech-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Hadoop</span>
+              <span class="tag">Spark</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Jivan517/BigData" target="_blank" rel="noopener">BigData Repo →</a>
+              <a href="https://github.com/Jivan517/Algorithms" target="_blank" rel="noopener">Algorithms →</a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="java data">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4"></path>
+                </svg>
+              </div>
+              <span class="visibility-tag public">Public</span>
+            </div>
+            <h3>Hidden Markov Model</h3>
+            <p>A Java simulation of Hidden Markov Models as used in automated speech recognition, exploring probabilistic state transitions and decoding.</p>
+            <div class="tech-tags">
+              <span class="tag">Java</span>
+              <span class="tag">HMM</span>
+              <span class="tag">Speech ML</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Jivan517/HiddenMarkovModel" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="web data">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m19 9-5 5-4-4-3 3"></path>
+                </svg>
+              </div>
+              <span class="visibility-tag public">Live Report</span>
+            </div>
+            <h3>Practical Machine Learning</h3>
+            <p>Prediction analysis write-up and tree visualizations built with R and HTML, published directly on this site.</p>
+            <div class="tech-tags">
+              <span class="tag">R</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">HTML</span>
+            </div>
+            <div class="project-links">
+              <a href="pml-report.html">Read Report →</a>
+              <a href="https://github.com/Jivan517/Practical-Machine-Learning---Coursera" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="java">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+              </div>
+              <span class="visibility-tag public">Public</span>
+            </div>
+            <h3>Design Patterns &amp; DI</h3>
+            <p>Clean implementations of Gang of Four design patterns in Java alongside Dependency Injection examples in C#.</p>
+            <div class="tech-tags">
+              <span class="tag">Java</span>
+              <span class="tag">C#</span>
+              <span class="tag">Design Patterns</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Jivan517/Design-Patterns" target="_blank" rel="noopener">Java Patterns →</a>
+              <a href="https://github.com/Jivan517/DependencyInjection" target="_blank" rel="noopener">C# DI →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">03 / Toolkit</span>
+            <h2>Skills &amp; Technologies</h2>
+            <p class="section-subtitle">Core strengths across backend engineering, API architecture, performance tuning, and agentic AI systems.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <h3>C# / .NET &amp; API Design</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">C# / .NET Core</span>
+              <span class="skill-pill">ASP.NET Core</span>
+              <span class="skill-pill">RESTful API Design</span>
+              <span class="skill-pill">OpenAPI / Swagger</span>
+              <span class="skill-pill">API Versioning</span>
+              <span class="skill-pill">Entity Framework</span>
+              <span class="skill-pill">Dependency Injection</span>
+              <span class="skill-pill">Clean Architecture</span>
+              <span class="skill-pill">Microservices</span>
+              <span class="skill-pill">Java / Spring</span>
+              <span class="skill-pill">SQL &amp; Relational DBs</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <h3>Performance Optimization</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Latency Reduction</span>
+              <span class="skill-pill">Profiling &amp; Benchmarking</span>
+              <span class="skill-pill">Async / Concurrency</span>
+              <span class="skill-pill">Memory Optimization</span>
+              <span class="skill-pill">Caching Strategies</span>
+              <span class="skill-pill">SQL Query Tuning</span>
+              <span class="skill-pill">Throughput Scaling</span>
+              <span class="skill-pill">Bottleneck Analysis</span>
+              <span class="skill-pill">Observability &amp; Telemetry</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <h3>AI Agents &amp; Automation</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">AI Agents Development</span>
+              <span class="skill-pill">Agentic Workflows</span>
+              <span class="skill-pill">Tool / Function Calling</span>
+              <span class="skill-pill">LLM Orchestration</span>
+              <span class="skill-pill">Prompt &amp; Context Engineering</span>
+              <span class="skill-pill">RAG Pipelines</span>
+              <span class="skill-pill">MCP &amp; Integrations</span>
+              <span class="skill-pill">Agent Evaluation</span>
+              <span class="skill-pill">Azure Data Factory</span>
+              <span class="skill-pill">CI/CD &amp; GitHub Actions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Writing & Talks -->
+    <section id="writing" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">04 / Writing &amp; Talks</span>
+            <h2>Blogs &amp; Notes</h2>
+          </div>
+        </div>
+
+        <div class="writing-grid">
+          <a class="card writing-card" href="https://code.jivannepali.me" target="_blank" rel="noopener">
+            <span class="writing-meta">code.jivannepali.me</span>
+            <h3>Programming Blog</h3>
+            <p>Notes on algorithms, data structures, numerical methods, anomaly detection, and practical engineering labs.</p>
+            <span class="writing-arrow">Read articles →</span>
+          </a>
+
+          <a class="card writing-card" href="https://blog.jivannepali.me" target="_blank" rel="noopener">
+            <span class="writing-meta">blog.jivannepali.me</span>
+            <h3>Personal Blog</h3>
+            <p>Thoughts on software engineering, business intelligence dashboards, big data, agile practices, and travel.</p>
+            <span class="writing-arrow">Explore blog →</span>
+          </a>
+
+          <a class="card writing-card" href="https://www.slideshare.net/nepaliJivanD" target="_blank" rel="noopener">
+            <span class="writing-meta">slideshare.net</span>
+            <h3>Presentations</h3>
+            <p>Technical slide decks, architecture walkthroughs, and academic presentations shared over the years.</p>
+            <span class="writing-arrow">View decks →</span>
+          </a>
+
+          <a class="card writing-card" href="pml-report.html">
+            <span class="writing-meta">Hosted Report</span>
+            <h3>Machine Learning Write-Up</h3>
+            <p>Prediction assignment report with R visualizations exploring model evaluation and decision trees.</p>
+            <span class="writing-arrow">Open report →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="reveal">
+      <div class="container">
+        <div class="card contact-card">
+          <span class="section-label">05 / Contact</span>
+          <h2>Let's connect and build something great.</h2>
+          <p>
+            Based in the Washington DC–Baltimore Area. Always happy to chat about software engineering, system design, AI/ML ideas, or interesting collaborations.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:contact@jivannepali.me">Email contact@jivannepali.me</a>
+            <button class="btn btn-secondary" id="copy-email-btn" type="button" data-email="contact@jivannepali.me">Copy Email</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="current-year">2026</span> Jivan Nepali · Washington DC–Baltimore Area</div>
+      <div class="footer-links">
+        <a href="https://github.com/Jivan517" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jivannepali" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://twitter.com/jivan517" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://www.slideshare.net/nepaliJivanD" target="_blank" rel="noopener">SlideShare</a>
+        <a href="https://www.facebook.com/nepalijivanD" target="_blank" rel="noopener">Facebook</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/portfolio.js"></script>
+
+  <!-- Default Statcounter code for Home Page https://jivannepali.me/ -->
+  <script type="text/javascript">
+    var sc_project = 12999798;
+    var sc_invisible = 1;
+    var sc_security = "21083e72";
+  </script>
+  <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
+  <noscript>
+    <div class="statcounter">
+      <a title="Web Analytics" href="https://statcounter.com/" target="_blank">
+        <img class="statcounter" src="https://c.statcounter.com/12999798/0/21083e72/1/" alt="Web Analytics" referrerPolicy="no-referrer-when-downgrade">
+      </a>
+    </div>
+  </noscript>
+  <!-- End of Statcounter Code -->
+</body>
 </html>

@@ -1,128 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Jivan Nepali's Personal Blog, Personal Website, Programming Blog">
-    <meta name="author" content="Jivan Nepali">
-    <link rel="shortcut icon" href="/favicon.ico">
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Jivan Nepali</title>
+  <meta name="description" content="Background, education, and engineering interests of Jivan Nepali — Software Engineer in the Washington DC–Baltimore Area.">
+  <meta name="author" content="Jivan Nepali">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body>
+  <div class="bg-backdrop" aria-hidden="true"></div>
 
-    <title>Jivan Nepali | About</title>
-
-    <!-- Bootstrap core CSS -->
-    <link href="assets/css/bootstrap.css" rel="stylesheet">
-
-    <!-- Custom styles for this template -->
-    <link href="assets/css/style.css" rel="stylesheet">
-    <link href="assets/css/font-awesome.min.css" rel="stylesheet">
-
-    <!-- Just for debugging purposes. Don't actually copy this line! -->
-    <!--[if lt IE 9]><script src="../../assets/js/ie8-responsive-file-warning.js"></script><![endif]-->
-
-    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
-  </head>
-
-  <body>
-
-    <!-- Static navbar -->
-    <div class="navbar navbar-default navbar-fixed-top" role="navigation">
-      <div class="container">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          
-        </div>
-        <div class="navbar-collapse collapse">
-          <ul class="nav navbar-nav navbar-right">
-            <li><a href="index.html">Home</a></li>
-            <li class="active"><a href="about.html">About</a></li>
-            <li><a href ="http://blog.nepalijivan.com.np" target ="_blank" alt="Personal Blog">Personal Blog</a></li>
-			<li><a href="http://code.nepalijivan.com.np" target ="_blank" alt="Programming Blog">Programming Blog</a></li>
-			<li><a href="http://www.slideshare.net/nepaliJivanD" target ="_blank" alt="Presentations">Presentations</a></li>
-          </ul>
-        </div><!--/.nav-collapse -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">JN</span>
+        <span>Jivan Nepali</span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#writing">Writing</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="active" href="about.html">Bio</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="icon-moon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
       </div>
     </div>
+  </header>
 
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label">About Me</span>
+        <h1>Jivan Nepali</h1>
+        <p class="section-subtitle">Software Engineer · AI/ML Enthusiast · Traveler · Washington DC–Baltimore Area</p>
+      </div>
+    </section>
 
-	<div id="aboutwrap">
-	    <div class="container">
-			<div class="row">
-				<div class="col-lg-6 col-lg-offset-3">
-				</div>
-			</div><! --/row -->
-	    </div> <!-- /container -->
-	</div><! --/aboutwrap -->
-	
-	<div class="container">
-		<div class="row centered mt mb">
-			<div class="col-lg-8 col-lg-offset-2">
-				<h1>Jivan Nepali</h1>
-				<p>Myself; Mr. Jivan Nepali, from Dang, Nepal; studied at Institute of Engineering, Pulchwok Campus, Lalitpur in Bachelor Level of Computer Engineering.</p><p>
-I had been involved in a project entitled " Warehouse based Intelligent Banking Transaction Analysis System" under the supervision of Prof. Dr. Subarna Shakya [Asst. Dean, IOE]. Currently, I've been working as a software engineer.</p><p>
-My personal interests include playing football, watching cricket, listening music, travelling & trekking. I love playing with data & codes.</p>
-			</div>
+    <section style="padding-top: 0;">
+      <div class="container about-grid">
+        <div class="card about-copy">
+          <p>
+            I'm originally from <strong>Dang, Nepal</strong>, and earned my Bachelor's degree in Computer Engineering at the <strong>Institute of Engineering, Pulchowk Campus, Lalitpur</strong>.
+          </p>
+          <p>
+            For my undergraduate thesis, I worked on a project titled <em>"Warehouse based Intelligent Banking Transaction Analysis System"</em> under the supervision of Prof. Dr. Subarna Shakya (Asst. Dean, IOE).
+          </p>
+          <p>
+            Since then, I've focused on backend engineering with <strong>C# / .NET</strong>, scalable <strong>API design</strong>, <strong>performance optimization</strong>, cloud data pipelines, and building practical <strong>AI agents</strong> and agentic workflows.
+          </p>
+          <p>
+            Outside of engineering, I enjoy playing football, watching cricket, listening to music, traveling, and trekking.
+          </p>
 
-		</div><! --/row -->
-	</div><! --/container -->
-	
-	<center>
-	<div id="footerwrap">
-		<div class="container">
-			<div class="row centered">
-				<div class="col-lg-12">
-					<p><b>SOFTWARE ENGINEER, MACHINE LEARNING ENTHUSIAST & TRAVELER</b></p>
-				</div>
-			<!-- You know me, right? I dunno how I became traveler, LOL -->
-				<div class="col-lg-12">
-					<p>Living in the amazing Kathmandu.</p>
-				</div>
-				<div class="col-lg-12">
-					<p><a href="mailto:jivan@nepalijivan.com.np">jivan@nepalijivan.com.np</a></p>
-					<p>Copyright &copy; 2015 || Jivan Nepali </p>
-				</div>
-			</div>
-		</div>
-	</div><! --/footerwrap -->
-	
-	</center>
-	<center>
-	<div id="social">
-		<div class="container">
-			<div class="row centered">
-				<div class="col-lg-3">
-					<a href="index.html"><i class="fa fa-dribbble"></i></a>
-				</div>
-				<div class="col-lg-3">
-					<a href="http://www.facebook.com/nepalijivanD" target ="_blank"><i class="fa fa-facebook"></i></a>
-				</div>
-				<div class="col-lg-3">
-					<a href="http://www.twitter.com/jivan517" target ="_blank"><i class="fa fa-twitter"></i></a>
-				</div>
-				<div class="col-lg-3">
-					<a href="http://www.linkedin.com/in/jivannepali" target ="_blank"><i class="fa fa-linkedin"></i></a>
-				</div>
-				
-			</div><! --/row -->
-		</div><! --/container -->
-	</div><! --/social -->
+          <div class="timeline" style="margin-top: 1.75rem;">
+            <div class="timeline-item">
+              <strong>C# / .NET, API Design, Performance &amp; AI Agents</strong>
+              <span>Washington DC–Baltimore Area · ASP.NET Core, REST APIs, Low-Latency Tuning, Agentic AI</span>
+            </div>
+            <div class="timeline-item">
+              <strong>B.E. in Computer Engineering</strong>
+              <span>Institute of Engineering, Pulchowk Campus, Lalitpur, Nepal</span>
+            </div>
+          </div>
 
-</center>
+          <div style="margin-top: 1.75rem;">
+            <a class="btn btn-primary" href="index.html#projects">Explore Projects →</a>
+          </div>
+        </div>
 
+        <div class="card travel-card">
+          <img src="assets/img/travel-thumb.jpg" alt="Jivan Nepali traveling on a swing">
+          <div class="travel-caption">
+            <strong>Get in Touch</strong>
+            <span><a href="mailto:contact@jivannepali.me" style="color:var(--accent)">contact@jivannepali.me</a></span>
+            <span>Washington DC–Baltimore Area</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <!-- Bootstrap core JavaScript
-    ================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-  </body>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="current-year">2026</span> Jivan Nepali</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="https://github.com/Jivan517" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jivannepali" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://code.jivannepali.me" target="_blank" rel="noopener">Tech Blog</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/portfolio.js"></script>
+</body>
 </html>
